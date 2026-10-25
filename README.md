@@ -10,7 +10,7 @@ I build data pipelines, predictive machine learning models, and interactive busi
 - 💼 Check out my featured projects below
 - ✉️ You can contact me at ggunjan229@gmail.com
 - 🧠 I’m currently diving deeper into Transformer Architectures, LLM Fine-Tuning, and Deep Learning
-- 🤝 Open to collaborating on open-source ML workflows, production data pipelines, and high-impact analytics engineering projects.
+- 🤝 Open to collaborating on data analysis, open-source ML workflows, production data pipelines, and high-impact analytics engineering projects.
 
 ---
 
