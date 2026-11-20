@@ -48,15 +48,15 @@
 
 ### 🚀 Featured Projects
 
-#### 1. 🌿 [Tirupati WildShield AI — Wildfire Susceptibility & Spread Simulation](https://github.com/ggunjan229/WildShield-AI)
+#### 1. 🌿 [WildShield AI - Wildfire Susceptibility & Spread Simulation](https://github.com/ggunjan229/WildShield-AI)
 - **Stack:** `Python` `Scikit-Learn` `XGBoost` `PyTorch (U-Net)` `Google Earth Engine` `Cellular Automata` `Streamlit`
 - Multi-source satellite wildfire risk and spread simulation suite combining **Google Earth Engine** remote sensing features with supervised ML classifiers (**Random Forest: 97.2% accuracy, 0.94 F1**; **XGBoost: 96.5% accuracy**; **Decision Tree: 95.8% accuracy**), a **U-Net** spatial segmentation model (**93.11% accuracy, 0.90 F1** on `128×128×8` tensors), and a directional **Cellular Automata** fire propagation engine across 1–12 hour horizons.
 
-#### 2. 🛠️ [FixMate — AI-Driven Service Demand Forecasting & Smart Worker Allocation](https://github.com/ggunjan229/FixMate)
+#### 2. 🛠️ [FixMate - AI-Driven Service Demand Forecasting & Smart Worker Allocation](https://github.com/ggunjan229/FixMate)
 - **Stack:** `Python` `Scikit-Learn` `HistGradientBoostingRegressor` `Ranking & Fairness Scoring` `Render`
 - Live on-demand service marketplace powered by a `HistGradientBoostingRegressor` regional demand forecaster (evaluated on a 90-day chronological holdout with 28-day spatial booking calibration within 6 km) and a **Scikit-Learn** worker-ranking engine (**0.765 NDCG@5**, **0.670 ROC-AUC**) paired with an interpretable fairness score.
 
-#### 3. 🛡️ [KillinTruder — Hybrid Network Intrusion Detection System](https://github.com/ggunjan229/KillinTruder)
+#### 3. 🛡️ [KillinTruder - Hybrid Network Intrusion Detection System](https://github.com/ggunjan229/KillinTruder)
 - **Stack:** `Python` `Scikit-Learn` `Flask` `SQLite` `HTML/CSS/JS`
 - Full-stack cybersecurity intrusion detection system combining ML/DL classification models with a **Flask REST API** (`/api/predict`, `/api/predict/batch`), **SQLite** real-time alert logging, and simulated cyberattack testing. *(India Innovates 2026 National Finalist project)*
 
