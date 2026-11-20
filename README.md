@@ -1,20 +1,19 @@
 # Hi 👋 My name is Gunjan Gupta
 
-### Data Analyst & Analytics Engineer
+### Machine Learning & Data Science Engineer | Applied ML, Predictive Modeling & Analytics
 
-## B.Tech CS (9.49 GPA) | IIT Madras Elite (Top 5% LLMs) | GATE DA '26 Qualified
-
-I build data pipelines, predictive machine learning models, and interactive business intelligence systems. From exploratory analysis and statistical modeling to building dimensional schemas and BI dashboards, I turn complex data into clear, scalable, and actionable solutions.
-
-- 📍 I’m based in India, Haryana
-- 💼 Check out my featured projects below
-- ✉️ You can contact me at ggunjan229@gmail.com
-- 🧠 I’m currently diving deeper into Transformer Architectures, LLM Fine-Tuning, and Deep Learning
-- 🤝 Open to collaborating on data analysis, open-source ML workflows, production data pipelines, and high-impact analytics engineering projects.
+## 🎓 B.Tech Computer Science (CGPA: **9.49**, Graduating 2027) | 📍 Sonipat, Haryana, India  
+## 🏆 **IIT Madras Elite (Top 5% LLMs)** | **GATE 2026 (Data Science & AI) Qualified — AIR 2604** | **India Innovates 2026 National Finalist**  
+## 📫 [ggunjan229@gmail.com](mailto:ggunjan229@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gunjan-gupta-047a792b9) | [LeetCode](https://leetcode.com/u/ggunjan229/)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🧠 Technical Stack
+- **Machine Learning & Modeling:** Scikit-Learn (`HistGradientBoostingRegressor`, Random Forest, Decision Tree, Logistic Regression), XGBoost, PyTorch (`U-Net`), Cellular Automata, Feature Engineering, Model Evaluation (`F1`, `ROC-AUC`, `NDCG`)
+- **Programming & Data Science:** Python (`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`), C++
+- **Databases & Data Engineering:** MySQL, PostgreSQL, SQLite, DuckDB, Parquet, CTEs & Window Functions
+- **Analytics & BI:** Power BI (DAX, Power Query), Advanced Excel, EDA, Cohort & RFM Analysis
+- **Deployment & Tools:** Streamlit, Flask, Render, Git, GitHub, Jupyter Notebook, Google Colab
 
 <p align="left">
   <!-- Languages & Core -->
@@ -47,29 +46,22 @@ I build data pipelines, predictive machine learning models, and interactive busi
 
 ---
 
-### 🚀 Featured Analytics & Engineering Projects
+### 🚀 Featured Projects
 
-#### 1. [Omnichannel Sales Performance & Cohort Retention Engine](https://github.com/ggunjan229/E-Commerce-Omnichannel-Sales-Performance-Cohort-Retention)
-* End-to-end commercial analytics pipeline across 100k+ orders featuring PostgreSQL star schemas, NTILE RFM segmentation, 12-month cohort retention triangles, and dynamic Excel freight leakage audits.
+#### 1. 🌿 [Tirupati WildShield AI — Wildfire Susceptibility & Spread Simulation](https://github.com/ggunjan229/WildShield-AI)
+- **Stack:** `Python` `Scikit-Learn` `XGBoost` `PyTorch (U-Net)` `Google Earth Engine` `Cellular Automata` `Streamlit`
+- Multi-source satellite wildfire risk and spread simulation suite combining **Google Earth Engine** remote sensing features with supervised ML classifiers (**Random Forest: 97.2% accuracy, 0.94 F1**; **XGBoost: 96.5% accuracy**; **Decision Tree: 95.8% accuracy**), a **U-Net** spatial segmentation model (**93.11% accuracy, 0.90 F1** on `128×128×8` tensors), and a directional **Cellular Automata** fire propagation engine across 1–12 hour horizons.
 
-#### 2. [Consumer Complaint Intelligence Platform](https://github.com/ggunjan229/Consumer-Complaint-Intelligence)
-* Analytical reporting and KPI dashboard engineered with DuckDB and Power BI to monitor issue severity trends, resolution SLAs, and complaint distributions across financial products.
+#### 2. 🛠️ [FixMate — AI-Driven Service Demand Forecasting & Smart Worker Allocation](https://github.com/ggunjan229/FixMate)
+- **Stack:** `Python` `Scikit-Learn` `HistGradientBoostingRegressor` `Ranking & Fairness Scoring` `Render`
+- Live on-demand service marketplace powered by a `HistGradientBoostingRegressor` regional demand forecaster (evaluated on a 90-day chronological holdout with 28-day spatial booking calibration within 6 km) and a **Scikit-Learn** worker-ranking engine (**0.765 NDCG@5**, **0.670 ROC-AUC**) paired with an interpretable fairness score.
 
-#### 3. [FixMate](https://github.com/ggunjan229/FixMate)
-* An intelligent platform designed to streamline device repair workflows and user diagnostics.
+#### 3. 🛡️ [KillinTruder — Hybrid Network Intrusion Detection System](https://github.com/ggunjan229/KillinTruder)
+- **Stack:** `Python` `Scikit-Learn` `Flask` `SQLite` `HTML/CSS/JS`
+- Full-stack cybersecurity intrusion detection system combining ML/DL classification models with a **Flask REST API** (`/api/predict`, `/api/predict/batch`), **SQLite** real-time alert logging, and simulated cyberattack testing. *(India Innovates 2026 National Finalist project)*
+
+#### 4. 📊 [Consumer Complaint Intelligence Pipeline (15.74M+ Records)](https://github.com/ggunjan229/Consumer-Complaint-Intelligence)
+- **Stack:** `Python` `DuckDB` `PyArrow` `Parquet` `SQL` `Power BI`
+- High-throughput data engineering pipeline cleaning **15.74M+** CFPB financial complaint records into compressed columnar Parquet formats (70% storage reduction) with SQL window-function analytics and interactive SLA breach diagnostics.
 
 ---
-
-### 🌐 Connect & Coding Profiles
-
-<p align="left">
-  <a href="https://github.com/ggunjan229" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/gunjan-gupta-047a792b9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/ggunjan229/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-</p>
