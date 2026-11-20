@@ -3,7 +3,7 @@
 ### Machine Learning & Data Science Engineer | Applied ML, Predictive Modeling & Analytics
 
 🎓 B.Tech Computer Science (CGPA: **9.49**, Graduating 2027) | 📍 Sonipat, Haryana, India  
-🏆 **IIT Madras Elite (Top 5% LLMs)** | **GATE 2026 (Data Science & AI) Qualified — AIR 2604** | **India Innovates 2026 National Finalist**  
+🏆 **IIT Madras Elite (Top 5% LLMs)** | **GATE 2026 (Data Science & AI) Qualified - AIR 2604** | **India Innovates 2026 National Finalist**  
 📫 [ggunjan229@gmail.com](mailto:ggunjan229@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gunjan-gupta-047a792b9) | [LeetCode](https://leetcode.com/u/ggunjan229/)
 
 ---
