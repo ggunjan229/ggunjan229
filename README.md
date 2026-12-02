@@ -1,7 +1,5 @@
 # Hi 👋 My name is Gunjan Gupta
 
-### Machine Learning & Data Science Engineer | Applied ML, Predictive Modeling & Analytics
-
 🎓 B.Tech Computer Science (CGPA: **9.49**, Graduating 2027) | 📍 Sonipat, Haryana, India  
 🏆 **IIT Madras Elite (Top 5% LLMs)** | **GATE 2026 (Data Science & AI) Qualified - AIR 2604** | **India Innovates 2026 National Finalist**  
 📫 [ggunjan229@gmail.com](mailto:ggunjan229@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gunjan-gupta-047a792b9) | [LeetCode](https://leetcode.com/u/ggunjan229/)
@@ -9,11 +7,11 @@
 ---
 
 ### 🧠 Technical Stack
-- **Machine Learning & Modeling:** Scikit-Learn (`HistGradientBoostingRegressor`, Random Forest, Decision Tree, Logistic Regression), XGBoost, PyTorch (`U-Net`), Cellular Automata, Feature Engineering, Model Evaluation (`F1`, `ROC-AUC`, `NDCG`)
-- **Programming & Data Science:** Python (`NumPy`, `Pandas`, `Matplotlib`, `Seaborn`), C++
-- **Databases & Data Engineering:** MySQL, PostgreSQL, SQLite, DuckDB, Parquet, CTEs & Window Functions
-- **Analytics & BI:** Power BI (DAX, Power Query), Advanced Excel, EDA, Cohort & RFM Analysis
-- **Deployment & Tools:** Streamlit, Flask, Render, Git, GitHub, Jupyter Notebook, Google Colab
+- **Programming Languages:** Python, C++
+- **Machine Learning:** Scikit-learn, Regression, Decision Tree, Random Forest, XGBoost, Feature Engineering, Model Evaluation
+- **Data Analysis & Visualization:** NumPy, Pandas, Matplotlib, Seaborn, Power BI, Excel
+- **Databases:** MySQL, PostgreSQL, DuckDB
+- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab, Streamlit, Render
 
 <p align="left">
   <!-- Languages & Core -->
@@ -48,17 +46,17 @@
 
 ### 🚀 Featured Projects
 
-#### 1. 🌿 [WildShield AI - Wildfire Susceptibility & Spread Simulation](https://github.com/ggunjan229/WildShield-AI)
-- **Stack:** `Python` `Scikit-Learn` `XGBoost` `PyTorch (U-Net)` `Google Earth Engine` `Cellular Automata` `Streamlit`
-- Multi-source satellite wildfire risk and spread simulation suite combining **Google Earth Engine** remote sensing features with supervised ML classifiers (**Random Forest: 97.2% accuracy, 0.94 F1**; **XGBoost: 96.5% accuracy**; **Decision Tree: 95.8% accuracy**), a **U-Net** spatial segmentation model (**93.11% accuracy, 0.90 F1** on `128×128×8` tensors), and a directional **Cellular Automata** fire propagation engine across 1–12 hour horizons.
+#### 1. 🌿 [VSASSFP - Vegetation and Spatial Analysis-based Smart System for Fire Prediction](https://github.com/ggunjan229/VSASSFP-Smart-System-for-Fire-Prediction)
+- **Stack:** `Python` `Scikit-Learn` `XGBoost` `Random Forest` `PyTorch (U-Net)` `Google Earth Engine` `Cellular Automata` `Streamlit`
+- Multi-source satellite wildfire risk and spread simulation suite combining **Google Earth Engine** remote sensing features with supervised ML classifiers (**Random Forest: 97.2% accuracy, 0.94 F1**; **XGBoost: 96.5% accuracy**; **Decision Tree: 95.8% accuracy**), a **U-Net** spatial segmentation model (**93.11% accuracy, 0.90 F1** on `128×128×8` tensors), and a directional **Cellular Automata** fire propagation engine across 1, 3, 6, 12 hour horizons.
 
 #### 2. 🛠️ [FixMate - AI-Driven Service Demand Forecasting & Smart Worker Allocation](https://github.com/ggunjan229/FixMate)
-- **Stack:** `Python` `Scikit-Learn` `HistGradientBoostingRegressor` `Ranking & Fairness Scoring` `Render`
-- Live on-demand service marketplace powered by a `HistGradientBoostingRegressor` regional demand forecaster (evaluated on a 90-day chronological holdout with 28-day spatial booking calibration within 6 km) and a **Scikit-Learn** worker-ranking engine (**0.765 NDCG@5**, **0.670 ROC-AUC**) paired with an interpretable fairness score.
+- **Stack:** `Python` `Scikit-Learn` `Logistic Regression` `Random Forest` `XGBoost` `Render`
+- Built a smart worker-allocation pipeline that ranks eligible workers using a machine-learning completion score and profile factors; developed a machine learning-based demand forecasting feature using Scikit-learn to estimate service area demand and support staffing decisions; also integrated a bilingual voice assistant to enhance user interaction.
 
 #### 3. 🛡️ [KillinTruder - Hybrid Network Intrusion Detection System](https://github.com/ggunjan229/KillinTruder)
-- **Stack:** `Python` `Scikit-Learn` `Flask` `SQLite` `HTML/CSS/JS`
-- Full-stack cybersecurity intrusion detection system combining ML/DL classification models with a **Flask REST API** (`/api/predict`, `/api/predict/batch`), **SQLite** real-time alert logging, and simulated cyberattack testing. *(India Innovates 2026 National Finalist project)*
+- **Stack:** `Python` `Scikit-Learn` `HTML/CSS/JS`
+- Full-stack cybersecurity intrusion detection system combining ML/DL classification models real-time alert logging, and simulated cyberattack testing.
 
 #### 4. 📊 [Consumer Complaint Intelligence Pipeline (15.74M+ Records)](https://github.com/ggunjan229/Consumer-Complaint-Intelligence)
 - **Stack:** `Python` `DuckDB` `PyArrow` `Parquet` `SQL` `Power BI`
