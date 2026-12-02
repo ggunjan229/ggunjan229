@@ -58,8 +58,4 @@
 - **Stack:** `Python` `Scikit-Learn` `HTML/CSS/JS`
 - Full-stack cybersecurity intrusion detection system combining ML/DL classification models real-time alert logging, and simulated cyberattack testing.
 
-#### 4. 📊 [Consumer Complaint Intelligence Pipeline (15.74M+ Records)](https://github.com/ggunjan229/Consumer-Complaint-Intelligence)
-- **Stack:** `Python` `DuckDB` `PyArrow` `Parquet` `SQL` `Power BI`
-- High-throughput data engineering pipeline cleaning **15.74M+** CFPB financial complaint records into compressed columnar Parquet formats (70% storage reduction) with SQL window-function analytics and interactive SLA breach diagnostics.
-
 ---
